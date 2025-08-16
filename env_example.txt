@@ -1,0 +1,26 @@
+# API Keys (optional)
+OPENAI_API_KEY=your_openai_api_key_here
+HUGGINGFACE_API_KEY=your_hf_api_key_here
+OPENWEATHER_API_KEY=your_openweather_api_key_here
+YOUTUBE_API_KEY=your_youtube_api_key_here
+
+# Media Sites Configuration
+MEDIA_SITES=youtube.com,allmanga.com,myanimelist.net,crunchyroll.com
+MEDIA_DEFAULT_SITE=
+AUTO_USE_LAST_SITE=true
+SITE_SELECTION_VOICE_TIMEOUT=7
+MEDIA_OPEN_COUNT_LIMIT=1
+
+# Assistant Settings
+HOTWORD_ENABLED=false
+HOTWORD_PHRASE=hey_jarvis
+HOTWORD_ALTERNATIVES=hey_jarvis,jarvis,computer,assistant
+LISTENING_TIMEOUT=5
+PROCESSING_TIMEOUT=10
+
+# TTS Settings
+TTS_VOICE_RATE=150
+TTS_VOICE_VOLUME=0.8
+
+# Offline Mode
+OFFLINE_MODE=false
